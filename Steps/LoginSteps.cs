@@ -76,6 +76,9 @@ public sealed class LoginSteps
             case "Login":
                 _state.Login = await new LoginPage(_state.Page).WaitForLoadAsync();
                 break;
+            case "Profile":
+                await new ProfilePage(_state.Page).WaitForLoadAsync();
+                break;
             default:
                 throw new ArgumentException($"Unknown menu link: {link}");
         }

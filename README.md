@@ -23,7 +23,7 @@ Known app quirk: the visit date field uses a Bootstrap date picker that re-parse
 wipes some typed dates. `AppointmentPage` sets the value without focusing the field, so the picker stays
 closed and the date survives submit.
 
-## Features and scenarios (12)
+## Features and scenarios (17)
 
 | Feature (tag) | Scenario |
 |---|---|
@@ -39,6 +39,11 @@ closed and the date survives submit.
 | history (`@history`) | A fresh session has no appointment history |
 | history | A booked appointment appears in the history |
 | history | Several bookings are listed in order |
+| navigation (`@navigation`) | A logged-in patient sees Home, History, Profile and Logout in the menu |
+| navigation | A visitor sees only Home and Login in the menu |
+| navigation | The profile page is still under construction |
+| navigation | Going Home from the menu keeps the session, so Make Appointment shows the form instead of the login |
+| navigation | A fresh appointment form has the default values |
 
 ## Running
 
@@ -85,11 +90,11 @@ CuraTests.csproj
 appsettings.json
 reqnroll.json
 GlobalUsings.cs
-Features/                  login, appointment, history
-Steps/                     LoginSteps, AppointmentSteps, HistorySteps
+Features/                  login, appointment, history, navigation
+Steps/                     LoginSteps, AppointmentSteps, HistorySteps, NavigationSteps
 Support/Hooks.cs           browser per run, context per scenario, trace + screenshot on failure
 Support/ScenarioState.cs   state shared between steps
 Support/TestConfig.cs      settings with env overrides
 Pages/                     BasePage, HomePage, LoginPage, AppointmentPage,
-                           ConfirmationPage, HistoryPage, SideMenu
+                           ConfirmationPage, HistoryPage, ProfilePage, SideMenu
 ```

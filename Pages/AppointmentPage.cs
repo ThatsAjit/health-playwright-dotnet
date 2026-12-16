@@ -52,4 +52,25 @@ public class AppointmentPage : BasePage
         await ClickBookAsync();
         return await new ConfirmationPage(Page).WaitForLoadAsync();
     }
+
+    /// <summary>The facility currently selected in the dropdown.</summary>
+    public async Task<string> SelectedFacilityAsync() =>
+        (await Facility.Locator("option:checked").InnerTextAsync()).Trim();
+
+    public Task<bool> IsReadmissionAppliedAsync() => Readmission.IsCheckedAsync();
+
+    /// <summary>Medicare, Medicaid or None, whichever radio button is selected.</summary>
+    public async Task<string> SelectedProgramAsync()
+    {
+        foreach (var program in new[] { "Medicare", "Medicaid", "None" })
+        {
+            if (await Page.Locator($"#radio_program_{program.ToLowerInvariant()}").IsCheckedAsync())
+            {
+                return program;
+            }
+        }
+        return "";
+    }
+
+    public async Task<string> CommentAsync() => (await Comment.InputValueAsync()).Trim();
 }
