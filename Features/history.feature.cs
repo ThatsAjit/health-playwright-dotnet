@@ -143,20 +143,20 @@ namespace CuraTests.Features
 #line 7
   await this.FeatureBackgroundAsync();
 #line hidden
-                global::Reqnroll.Table table8 = new global::Reqnroll.Table(new string[] {
+                global::Reqnroll.Table table12 = new global::Reqnroll.Table(new string[] {
                             "facility",
                             "Seoul CURA Healthcare Center"});
-                table8.AddRow(new string[] {
+                table12.AddRow(new string[] {
                             "program",
                             "None"});
-                table8.AddRow(new string[] {
+                table12.AddRow(new string[] {
                             "visit date",
                             "05/02/2027"});
-                table8.AddRow(new string[] {
+                table12.AddRow(new string[] {
                             "comment",
                             "Annual check"});
 #line 15
-    await testRunner.GivenAsync("I book an appointment with:", ((string)(null)), table8, "Given ");
+    await testRunner.GivenAsync("I book an appointment with:", ((string)(null)), table12, "Given ");
 #line hidden
 #line 20
     await testRunner.WhenAsync("I choose \"History\" from the menu", ((string)(null)), ((global::Reqnroll.Table)(null)), "When ");
@@ -164,23 +164,23 @@ namespace CuraTests.Features
 #line 21
     await testRunner.ThenAsync("the history has 1 appointments", ((string)(null)), ((global::Reqnroll.Table)(null)), "Then ");
 #line hidden
-                global::Reqnroll.Table table9 = new global::Reqnroll.Table(new string[] {
+                global::Reqnroll.Table table13 = new global::Reqnroll.Table(new string[] {
                             "visit date",
                             "05/02/2027"});
-                table9.AddRow(new string[] {
+                table13.AddRow(new string[] {
                             "facility",
                             "Seoul CURA Healthcare Center"});
-                table9.AddRow(new string[] {
+                table13.AddRow(new string[] {
                             "readmission",
                             "No"});
-                table9.AddRow(new string[] {
+                table13.AddRow(new string[] {
                             "program",
                             "None"});
-                table9.AddRow(new string[] {
+                table13.AddRow(new string[] {
                             "comment",
                             "Annual check"});
 #line 22
-    await testRunner.AndAsync("history entry 1 shows:", ((string)(null)), table9, "And ");
+    await testRunner.AndAsync("history entry 1 shows:", ((string)(null)), table13, "And ");
 #line hidden
             }
             await this.ScenarioCleanupAsync();
@@ -206,11 +206,11 @@ namespace CuraTests.Features
 #line 7
   await this.FeatureBackgroundAsync();
 #line hidden
-                global::Reqnroll.Table table10 = new global::Reqnroll.Table(new string[] {
+                global::Reqnroll.Table table14 = new global::Reqnroll.Table(new string[] {
                             "visit date",
                             "01/03/2027"});
 #line 30
-    await testRunner.GivenAsync("I book an appointment with:", ((string)(null)), table10, "Given ");
+    await testRunner.GivenAsync("I book an appointment with:", ((string)(null)), table14, "Given ");
 #line hidden
 #line 32
     await testRunner.AndAsync("I click Go to Homepage", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
@@ -218,14 +218,14 @@ namespace CuraTests.Features
 #line 33
     await testRunner.AndAsync("I click Make Appointment", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
 #line hidden
-                global::Reqnroll.Table table11 = new global::Reqnroll.Table(new string[] {
+                global::Reqnroll.Table table15 = new global::Reqnroll.Table(new string[] {
                             "facility",
                             "Hongkong CURA Healthcare Center"});
-                table11.AddRow(new string[] {
+                table15.AddRow(new string[] {
                             "visit date",
                             "02/03/2027"});
 #line 34
-    await testRunner.AndAsync("I book an appointment with:", ((string)(null)), table11, "And ");
+    await testRunner.AndAsync("I book an appointment with:", ((string)(null)), table15, "And ");
 #line hidden
 #line 37
     await testRunner.WhenAsync("I choose \"History\" from the menu", ((string)(null)), ((global::Reqnroll.Table)(null)), "When ");
@@ -233,20 +233,20 @@ namespace CuraTests.Features
 #line 38
     await testRunner.ThenAsync("the history has 2 appointments", ((string)(null)), ((global::Reqnroll.Table)(null)), "Then ");
 #line hidden
-                global::Reqnroll.Table table12 = new global::Reqnroll.Table(new string[] {
+                global::Reqnroll.Table table16 = new global::Reqnroll.Table(new string[] {
                             "visit date",
                             "01/03/2027"});
 #line 39
-    await testRunner.AndAsync("history entry 1 shows:", ((string)(null)), table12, "And ");
+    await testRunner.AndAsync("history entry 1 shows:", ((string)(null)), table16, "And ");
 #line hidden
-                global::Reqnroll.Table table13 = new global::Reqnroll.Table(new string[] {
+                global::Reqnroll.Table table17 = new global::Reqnroll.Table(new string[] {
                             "visit date",
                             "02/03/2027"});
-                table13.AddRow(new string[] {
+                table17.AddRow(new string[] {
                             "facility",
                             "Hongkong CURA Healthcare Center"});
 #line 41
-    await testRunner.AndAsync("history entry 2 shows:", ((string)(null)), table13, "And ");
+    await testRunner.AndAsync("history entry 2 shows:", ((string)(null)), table17, "And ");
 #line hidden
             }
             await this.ScenarioCleanupAsync();

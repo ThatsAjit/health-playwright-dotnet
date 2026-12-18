@@ -23,7 +23,7 @@ Known app quirk: the visit date field uses a Bootstrap date picker that re-parse
 wipes some typed dates. `AppointmentPage` sets the value without focusing the field, so the picker stays
 closed and the date survives submit.
 
-## Features and scenarios (17)
+## Features and scenarios (24)
 
 | Feature (tag) | Scenario |
 |---|---|
@@ -44,6 +44,13 @@ closed and the date survives submit.
 | navigation | The profile page is still under construction |
 | navigation | Going Home from the menu keeps the session, so Make Appointment shows the form instead of the login |
 | navigation | A fresh appointment form has the default values |
+| content (`@content`) | The home page shows the clinic's name and tagline |
+| content | The footer shows the clinic's contact details |
+| content | The login page shows the demo account in read-only fields |
+| content | Logging in with blank credentials shows the error |
+| content | A failed submit keeps the chosen facility, program and comment |
+| content | Focusing the visit date opens a date picker |
+| content | The confirmation explains that the appointment has been booked |
 
 ## Running
 

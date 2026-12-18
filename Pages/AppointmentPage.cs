@@ -14,6 +14,7 @@ public class AppointmentPage : BasePage
     private ILocator VisitDate => Page.Locator("#txt_visit_date");
     private ILocator Comment => Page.Locator("#txt_comment");
     private ILocator BookButton => Page.Locator("#btn-book-appointment");
+    private ILocator DatePicker => Page.Locator("div.datepicker").First;
 
     public async Task<AppointmentPage> WaitForLoadAsync()
     {
@@ -41,6 +42,22 @@ public class AppointmentPage : BasePage
     /// </summary>
     public Task SetVisitDateAsync(string ddMMyyyy) =>
         VisitDate.EvaluateAsync("(el, v) => { el.value = v; el.dispatchEvent(new Event('change', { bubbles: true })); }", ddMMyyyy);
+
+    /// <summary>The Bootstrap date picker opens on focus.</summary>
+    public Task OpenDatePickerAsync() => VisitDate.FocusAsync();
+
+    public async Task<bool> IsDatePickerShownAsync()
+    {
+        try
+        {
+            await DatePicker.WaitForAsync(new() { State = WaitForSelectorState.Visible, Timeout = 5000 });
+            return true;
+        }
+        catch (TimeoutException)
+        {
+            return false;
+        }
+    }
 
     public Task SetCommentAsync(string comment) => Comment.FillAsync(comment);
 

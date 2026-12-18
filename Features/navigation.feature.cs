@@ -104,16 +104,16 @@ namespace CuraTests.Features
 #line 8
     await testRunner.GivenAsync("I am logged in with the demo account", ((string)(null)), ((global::Reqnroll.Table)(null)), "Given ");
 #line hidden
-                global::Reqnroll.Table table14 = new global::Reqnroll.Table(new string[] {
+                global::Reqnroll.Table table18 = new global::Reqnroll.Table(new string[] {
                             "Home"});
-                table14.AddRow(new string[] {
+                table18.AddRow(new string[] {
                             "History"});
-                table14.AddRow(new string[] {
+                table18.AddRow(new string[] {
                             "Profile"});
-                table14.AddRow(new string[] {
+                table18.AddRow(new string[] {
                             "Logout"});
 #line 9
-    await testRunner.ThenAsync("the menu lists exactly:", ((string)(null)), table14, "Then ");
+    await testRunner.ThenAsync("the menu lists exactly:", ((string)(null)), table18, "Then ");
 #line hidden
             }
             await this.ScenarioCleanupAsync();
@@ -139,12 +139,12 @@ namespace CuraTests.Features
 #line 16
     await testRunner.GivenAsync("I open CURA Healthcare", ((string)(null)), ((global::Reqnroll.Table)(null)), "Given ");
 #line hidden
-                global::Reqnroll.Table table15 = new global::Reqnroll.Table(new string[] {
+                global::Reqnroll.Table table19 = new global::Reqnroll.Table(new string[] {
                             "Home"});
-                table15.AddRow(new string[] {
+                table19.AddRow(new string[] {
                             "Login"});
 #line 17
-    await testRunner.ThenAsync("the menu lists exactly:", ((string)(null)), table15, "Then ");
+    await testRunner.ThenAsync("the menu lists exactly:", ((string)(null)), table19, "Then ");
 #line hidden
 #line 20
     await testRunner.AndAsync("the menu does not offer \"History\"", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
@@ -244,20 +244,20 @@ namespace CuraTests.Features
 #line 36
     await testRunner.GivenAsync("I am logged in with the demo account", ((string)(null)), ((global::Reqnroll.Table)(null)), "Given ");
 #line hidden
-                global::Reqnroll.Table table16 = new global::Reqnroll.Table(new string[] {
+                global::Reqnroll.Table table20 = new global::Reqnroll.Table(new string[] {
                             "facility",
                             "Tokyo CURA Healthcare Center"});
-                table16.AddRow(new string[] {
+                table20.AddRow(new string[] {
                             "readmission",
                             "No"});
-                table16.AddRow(new string[] {
+                table20.AddRow(new string[] {
                             "program",
                             "Medicare"});
-                table16.AddRow(new string[] {
+                table20.AddRow(new string[] {
                             "comment",
                             ""});
 #line 37
-    await testRunner.ThenAsync("the appointment form has the defaults:", ((string)(null)), table16, "Then ");
+    await testRunner.ThenAsync("the appointment form has the defaults:", ((string)(null)), table20, "Then ");
 #line hidden
             }
             await this.ScenarioCleanupAsync();
