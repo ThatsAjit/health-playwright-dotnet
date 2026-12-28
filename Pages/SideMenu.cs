@@ -20,6 +20,23 @@ public class SideMenu : BasePage
         return this;
     }
 
+    private ILocator Wrapper => Page.Locator("#sidebar-wrapper");
+
+    /// <summary>
+    /// Closes the menu with the cross at its top. The hamburger toggle is drawn over the cross, so a
+    /// pointer click would land on the toggle; the click event is dispatched on the cross itself.
+    /// </summary>
+    public Task CloseAsync() => Page.Locator("#menu-close").DispatchEventAsync("click");
+
+    /// <summary>The panel carries the class "active" while it is slid in; waits for the expected state.</summary>
+    public Task ExpectOpenAsync(bool open)
+    {
+        var active = new System.Text.RegularExpressions.Regex(@"(^|\s)active(\s|$)");
+        return open
+            ? Assertions.Expect(Wrapper).ToHaveClassAsync(active)
+            : Assertions.Expect(Wrapper).Not.ToHaveClassAsync(active);
+    }
+
     public async Task<IReadOnlyList<string>> LinksAsync() =>
         (await Links.AllInnerTextsAsync()).Select(t => t.Trim()).Where(t => t.Length > 0).ToList();
 

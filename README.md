@@ -23,7 +23,7 @@ Known app quirk: the visit date field uses a Bootstrap date picker that re-parse
 wipes some typed dates. `AppointmentPage` sets the value without focusing the field, so the picker stays
 closed and the date survives submit.
 
-## Features and scenarios (24)
+## Features and scenarios (34)
 
 | Feature (tag) | Scenario |
 |---|---|
@@ -51,6 +51,13 @@ closed and the date survives submit.
 | content | A failed submit keeps the chosen facility, program and comment |
 | content | Focusing the visit date opens a date picker |
 | content | The confirmation explains that the appointment has been booked |
+| access (`@access`) | A visitor who opens a patient page directly is sent to the home page (history.php, appointment.php) |
+| access | After logging out the history page is closed again |
+| access | The menu opens with the toggle and closes with its close button |
+| access | The footer shows three social icons |
+| access | The footer copyright names the clinic and a year |
+| access | Each healthcare program is carried to the confirmation (Medicare, Medicaid, None) |
+| access | Hospital readmission that is ticked and then unticked is not applied |
 
 ## Running
 
